@@ -185,7 +185,7 @@ Meet The Team
 H2
 The people building it.
 Founders who have shipped immersive technology into real classrooms since 2022, with commercial and operating leadership alongside them.
-Nelly Essien, Co-Founder and CEO
+Alero Thompson, Co-Founder and CEO
 Leads strategy, partnerships and institutional relationships across the group.
 Kingsley Jerome, Co-Founder and CTO
 Leads engineering, 3D production and the AR and VR runtime. With the company since 2018.

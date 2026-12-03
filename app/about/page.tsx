@@ -19,7 +19,7 @@ const BELIEFS = [
 ];
 
 const TEAM = [
-  { name: "Nelly Essien", role: "Co-Founder and CEO", bio: "Leads strategy, partnerships and institutional relationships across the group.", accent: "#FFEB59" },
+  { name: "Alero Thompson", role: "Co-Founder and CEO", bio: "Leads strategy, partnerships and institutional relationships across the group.", accent: "#FFEB59" },
   { name: "Kingsley Jerome", role: "Co-Founder and CTO", bio: "Leads engineering, 3D production and the AR and VR runtime. With the company since 2018.", accent: "#2C276C" },
   { name: "Aduragbemi Shobowale", role: "Distribution and Sales Lead", bio: "Owns the sales pipeline, device distribution and the school and retail channel.", accent: "#B6502E" },
   { name: "Michael Shadrack Waltha", role: "Customer Success Lead", bio: "Supported by a production team of 3D artists, developers, instructional designers and field trainers.", accent: "#6E67B8" },
